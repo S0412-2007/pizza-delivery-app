@@ -1,0 +1,14 @@
+# Environment variables - NEVER upload these
+server/.env
+
+# Dependencies - too large to upload, npm install recreates them
+server/node_modules/
+client/node_modules/
+
+# Build output
+client/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
